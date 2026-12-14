@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/timhxww/timhxww/main/banner.jpg" alt="theophanyy banner" width="100%" />
-</p>
-
-<p align="center">
   <sub>Reverse Engineering · Binary Exploitation (pwn) · Vulnerability Research</sub>
 </p>
 
